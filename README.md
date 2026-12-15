@@ -30,7 +30,7 @@ Status: ✅ solved · ⬜ not yet solved
 |---|---------|------------|----------|--------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [1-10](1-10.ipynb) | ✅ |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [1-10](1-10.ipynb) | ✅ |
-| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [1-10](1-10.ipynb) | ⬜ |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [1-10](1-10.ipynb) | ✅ |
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | [1-10](1-10.ipynb) | ⬜ |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | [1-10](1-10.ipynb) | ⬜ |
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | [1-10](1-10.ipynb) | ⬜ |
