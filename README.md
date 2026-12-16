@@ -38,3 +38,13 @@ Status: ✅ solved · ⬜ not yet solved
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | [1-10](1-10.ipynb) | ⬜ |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [1-10](1-10.ipynb) | ⬜ |
 | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | [1-10](1-10.ipynb) | ⬜ |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [11-20](11-20.ipynb) | ⬜ |
+| 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | [11-20](11-20.ipynb) | ⬜ |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [11-20](11-20.ipynb) | ⬜ |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [11-20](11-20.ipynb) | ⬜ |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [11-20](11-20.ipynb) | ⬜ |
+| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | [11-20](11-20.ipynb) | ⬜ |
+| 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | [11-20](11-20.ipynb) | ⬜ |
+| 18 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | [11-20](11-20.ipynb) | ⬜ |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [11-20](11-20.ipynb) | ⬜ |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [11-20](11-20.ipynb) | ⬜ |
