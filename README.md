@@ -36,7 +36,7 @@ Status: ✅ solved · ⬜ not yet solved
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | [1-10](1-10.ipynb) | ⬜ |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | [1-10](1-10.ipynb) | ⬜ |
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | [1-10](1-10.ipynb) | ⬜ |
-| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [1-10](1-10.ipynb) | ⬜ |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [1-10](1-10.ipynb) | ✅ |
 | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | [1-10](1-10.ipynb) | ⬜ |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [11-20](11-20.ipynb) | ⬜ |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | [11-20](11-20.ipynb) | ⬜ |
