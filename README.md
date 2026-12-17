@@ -41,7 +41,7 @@ Status: ✅ solved · ⬜ not yet solved
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [11-20](11-20.ipynb) | ⬜ |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | [11-20](11-20.ipynb) | ⬜ |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [11-20](11-20.ipynb) | ✅ |
-| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [11-20](11-20.ipynb) | ⬜ |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [11-20](11-20.ipynb) | ✅ |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [11-20](11-20.ipynb) | ⬜ |
 | 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | [11-20](11-20.ipynb) | ⬜ |
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | [11-20](11-20.ipynb) | ⬜ |
